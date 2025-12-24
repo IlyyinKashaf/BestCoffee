@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Coffee - Details</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Best Coffee ☕</div>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/menu">Menu</a></li>
+                <li><a href="/best-picks">Best Picks</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="/admin">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <a href="/menu" class="btn" style="margin-bottom: 1rem;">&larr; Back to Menu</a>
+        
+        <div id="coffee-details" class="coffee-card" style="text-align: left;">
+            <h1 id="coffee-name">Loading...</h1>
+            <p id="coffee-description">...</p>
+            <br>
+            <p><strong>Ingredients:</strong> <span id="coffee-ingredients"></span></p>
+            <br>
+            <h3>Recipe</h3>
+            <p id="coffee-recipe"></p>
+            <br>
+            <h4 id="coffee-rating" style="color: goldenrod;"></h4>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Best Coffee. All Rights Reserved.</p>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
